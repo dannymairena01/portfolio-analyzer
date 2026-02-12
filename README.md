@@ -1,4 +1,4 @@
-# Portfolio Analyzer 📊
+# Portfolio Analyzer 
 
 A modern, AI-powered financial portfolio analyzer built with Next.js. Track your investment holdings with real-time stock data and receive intelligent insights powered by Google's Gemini AI.
 
@@ -6,7 +6,7 @@ A modern, AI-powered financial portfolio analyzer built with Next.js. Track your
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
 ![React](https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react)
 
-## ✨ Features
+## Features
 
 - **Real-Time Stock Data**: Fetch live stock prices and company information via Alpha Vantage API
 - **AI-Powered Insights**: Get intelligent portfolio analysis using Google Gemini AI
@@ -15,7 +15,7 @@ A modern, AI-powered financial portfolio analyzer built with Next.js. Track your
 - **Premium Dark Theme**: Modern, eye-catching design with smooth animations
 - **Responsive Design**: Works seamlessly on desktop and mobile devices
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -58,7 +58,7 @@ A modern, AI-powered financial portfolio analyzer built with Next.js. Track your
 
 1. **Add Holdings**: Enter a stock symbol (e.g., `AAPL`), number of shares, and purchase price
 2. **View Portfolio**: See your total portfolio value, gain/loss, and allocation
-3. **Generate AI Insights**: Click "Generate Insights" to get AI-powered analysis including:
+3. **Generate AI Insights**: Click "Generate Insights" to get AI-powered analysis, including:
    - Portfolio composition analysis
    - Risk assessment
    - Performance evaluation
@@ -76,7 +76,7 @@ A modern, AI-powered financial portfolio analyzer built with Next.js. Track your
 - **Stock Data**: Alpha Vantage API
 - **Styling**: Vanilla CSS (CSS Modules)
 
-## 📝 API Limitations
+## API Limitations
 
 ### Alpha Vantage (Free Tier)
 - 25 requests per day (with free API key)
@@ -87,7 +87,7 @@ A modern, AI-powered financial portfolio analyzer built with Next.js. Track your
 - Rate limits apply based on your API key tier
 - Sufficient for personal use and demos
 
-## 🎨 Design Features
+## Design Features
 
 - Premium dark theme with gradient accents
 - Smooth animations and micro-interactions
@@ -96,7 +96,7 @@ A modern, AI-powered financial portfolio analyzer built with Next.js. Track your
 - Color-coded gains/losses
 - Interactive charts and visualizations
 
-## 📦 Project Structure
+## Project Structure
 
 ```
 src/
@@ -120,29 +120,29 @@ src/
     └── index.ts                # TypeScript types
 ```
 
-## 🔐 Environment Variables
+## Environment Variables
 
 | Variable | Description | Required |
 |----------|-------------|----------|
 | `ALPHA_VANTAGE_API_KEY` | Alpha Vantage API key for stock data | Yes |
 | `GOOGLE_AI_API_KEY` | Google AI API key for insights | Yes |
 
-## 🚧 Known Limitations
+## Known Limitations
 
 - Stock data is limited to symbols available via Alpha Vantage
 - AI insights require an active Google AI API key
 - Rate limits apply based on your API tier
 - Historical data tracking not included in this version
 
-## 🤝 Contributing
+## Contributing
 
 This is a demo project built as part of the 100 Day Challenge. Feel free to fork and customize!
 
-## 📄 License
+## License
 
 MIT License - feel free to use this project for learning and personal use.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [Alpha Vantage](https://www.alphavantage.co/) for stock market data
 - [Google AI](https://ai.google.dev/) for Gemini API
@@ -151,4 +151,4 @@ MIT License - feel free to use this project for learning and personal use.
 
 ---
 
-Built with ❤️ using Next.js and AI
+Built using Next.js and AI
