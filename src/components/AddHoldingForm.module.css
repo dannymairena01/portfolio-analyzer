@@ -1,0 +1,42 @@
+.formCard {
+    composes: card from global;
+    max-width: 600px;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .form {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr auto;
+        align-items: end;
+        gap: 1rem;
+    }
+
+    .formGroup {
+        margin-bottom: 0;
+    }
+
+    .form button {
+        white-space: nowrap;
+    }
+}
